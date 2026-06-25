@@ -26,7 +26,7 @@ const Home = async () => {
               className="h-40 w-full object-contain mb-3 bg-white rounded p-2"  
             />
             <h2 className="text-sm font-semibold line-clamp-2 mb-1 flex-1">{producto.title}</h2>
-            <p className="text-teal-400 font-bold">{producto.price}</p>
+            <p className="text-teal-400 font-bold">$ {producto.price}</p>
           </Link>
         ))}
       </div>

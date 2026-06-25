@@ -27,12 +27,39 @@ const CarritoPage = () => {
     }
 
   return (
-    <div>
-        <ul>
+    <div className="max-w-3xl mx-auto p-6">
+        <h1 className="text-2xl font-bold mb-6">Tu Carrito</h1>
+        <ul className="flex flex-col gap-3">
             {items.map((item:Producto)=>(
-                <p key={item.id}>{item.title}</p>
+                <li key={item.id}>
+                    <img 
+                        src={item.image} 
+                        alt={item.title}
+                        className="w-16 h-16 object-contain bg-white rounded p-1" 
+                    />
+                    <div className="flex-1">
+                        <p className="font-semibold line-clamp-1">{item.title}</p>
+                        <p className="text-gray-400 text-sm">
+                            $ {item.price} x {item.cantidad} = {' '}
+                            <span className="text-teal-400 font-bold text-base">
+                                $ {(item.price*item.cantidad).toFixed(2)}
+                            </span>
+                        </p>
+                    </div>
+                    <button onClick={()=>quitar(item.id)} className="text-red-400 hover:text-red-300 px-2 cursor-pointer">
+                        Quitar
+                    </button>
+                </li>
             ))}
         </ul>
+        <div className="flex items-center justify-between mt-6 border-t border-slate-700 pt-4">
+            <p className="text-xl font-bold">
+                Total: <span className="text-teal-400">{total.toFixed(2)}</span>
+            </p>
+            <button onClick={vaciar} className="bg-slate-700 hover:bg-slate-600 px-4 py-2 rounded-lg cursor-pointer">
+                Vaciar Carrito
+            </button>
+        </div>
     </div>
   )
 }
