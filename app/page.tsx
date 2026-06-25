@@ -11,7 +11,7 @@ const Home = async () => {
 
 
   return (
-    <main className="max-w-5xl mx-auto p-6">
+    <main className="max-w-5xl mx-auto p-6 bg-slate-800">
       <h1 className="text-2xl font-bold mb-6">Catalogo</h1>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {productos.map((producto)=>(

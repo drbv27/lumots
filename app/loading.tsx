@@ -1,10 +1,8 @@
-import React from 'react'
+import Loader from "./components/Loader"
 
 const loading = () => {
   return (
-    <div>
-        <h2 className='text-3xl text-teal-400 font-bold'>Loading....</h2>
-    </div>
+    <Loader texto="Cargando productos..."/>
   )
 }
 
