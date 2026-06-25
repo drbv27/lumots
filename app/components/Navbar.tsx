@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import Logo from '@/app/components/Logo'
 import IconoCarrito from '@/app/components/IconoCarrito'
+import CarritoSheet from './CarritoSheet'
 
 // Server Component (sin 'use client'): solo arma la barra.
 // Contiene IconoCarrito, que SI es Client Component. Eso esta permitido.
@@ -14,6 +15,7 @@ export default function Navbar() {
         <Link href="/" className="text-gray-300 hover:text-white">Catalogo</Link>
         <Link href="/acerca" className="text-gray-300 hover:text-white">Acerca</Link>
         <IconoCarrito />
+        <CarritoSheet/>
       </div>
     </nav>
   )
