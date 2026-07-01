@@ -1,0 +1,50 @@
+[
+  {
+    "id": "seed-1",
+    "productoId": 1,
+    "autor": "Lucia",
+    "texto": "La mochila es comodisima y entra la notebook de 15 pulgadas sin problema.",
+    "estrellas": 5,
+    "fecha": "2026-06-20T14:30:00.000Z"
+  },
+  {
+    "id": "seed-2",
+    "productoId": 1,
+    "autor": "Martin",
+    "texto": "Buena calidad, aunque el color es un poco mas oscuro que en la foto.",
+    "estrellas": 4,
+    "fecha": "2026-06-21T09:15:00.000Z"
+  },
+  {
+    "id": "seed-3",
+    "productoId": 2,
+    "autor": "Sofia",
+    "texto": "Excelente relacion precio-calidad. La recomiendo.",
+    "estrellas": 5,
+    "fecha": "2026-06-22T18:45:00.000Z"
+  },
+  {
+    "id": "seed-4",
+    "productoId": 3,
+    "autor": "Diego",
+    "texto": "Muy mal producto relacion precio-calidad pesima.No Lo recomiendo.",
+    "estrellas": 1,
+    "fecha": "2026-06-22T18:45:00.000Z"
+  },
+  {
+    "id": "0.3765080942932545",
+    "productoId": 3,
+    "autor": "Profe",
+    "texto": "Probando el POST",
+    "estrellas": 5,
+    "fecha": "2026-07-01T02:42:47.554Z"
+  },
+  {
+    "id": "0.5396704161938755",
+    "productoId": 1,
+    "autor": "Profe",
+    "texto": "Probando el POST 2",
+    "estrellas": 3,
+    "fecha": "2026-07-01T02:46:04.073Z"
+  }
+]

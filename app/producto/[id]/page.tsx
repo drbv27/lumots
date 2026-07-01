@@ -2,6 +2,7 @@ import Link from "next/link"
 import { Producto } from "@/types"
 import { notFound } from "next/navigation"
 import BotonAgregar from "@/app/components/BotonAgregar"
+import Resenas from "@/app/components/Resenas"
 
 
 //de next 15+, params llega a los server componets como una Promise.
@@ -28,6 +29,7 @@ const ProductPage = async ( { params }:{ params:Promise<{id:string} >} ) => {
           <p className="text-gray-400 mb-6">{producto.description}</p>
           {/* La parte interactiva se delega al Client Component */}
           <BotonAgregar producto={producto} />
+          <Resenas productoId={producto.id}/>
         </div>
       </div>
     </div>
